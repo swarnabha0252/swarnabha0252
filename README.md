@@ -15,7 +15,7 @@ I'm a sophomore studying **Civil Engineering at Jadavpur University**, and I'm a
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=45&section=header&text=Featured%20Project&fontSize=22&fontColor=fff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=45&section=header&text=Featured%20Projects&fontSize=22&fontColor=fff" width="100%"/>
 
 <br>
 
@@ -29,8 +29,17 @@ A dot-matrix cassette player widget for Android that shows and controls music fr
 
 <p>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<a href="https://github.com/swarnabha0252/dot-musica/releases"><img src="https://img.shields.io/badge/Download-APK-000000?style=for-the-badge&logo=android&logoColor=white"/></a>
+</p>
+
+<br>
+
+### [Concrete Strength Estimator](https://github.com/swarnabha0252/concrete-strength-estimator)
+
+A web dashboard that predicts the compressive strength of concrete (in MPa) as you adjust 15 mix parameters.
+
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 <br>
@@ -73,13 +82,6 @@ A dot-matrix cassette player widget for Android that shows and controls music fr
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-### Mobile Development
-
-<p>
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
 </p>
 
 </div>
