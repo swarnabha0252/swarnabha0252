@@ -19,16 +19,23 @@ I'm a sophomore studying **Civil Engineering at Jadavpur University**, and I'm a
 
 <br>
 
-<a href="https://github.com/swarnabha0252/dot-musica">
-<img src="https://raw.githubusercontent.com/swarnabha0252/dot-musica/main/docs/widget-4x2.png" width="480" alt="Dot Musica widget"/>
-</a>
+### [FileDrop](https://github.com/swarnabha0252/filedrop)
 
-### [Dot Musica](https://github.com/swarnabha0252/dot-musica)
-
-A dot-matrix cassette player widget for Android that shows and controls music from any app, with spinning reels, instant controls, Black / White / Glass themes and a sleep timer.
+A file sharing app that gives you a link which expires after a set time or number of downloads.
 
 <p>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+<br>
+
+### [Hertzsprung-Russell Star Classification](https://github.com/swarnabha0252/Hertzsprung-Russell-Classification)
+
+Machine learning models that classify stars by temperature, luminosity and radius, comparing Random Forest with Logistic Regression.
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 </p>
 
 <br>
