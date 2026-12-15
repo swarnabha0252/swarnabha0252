@@ -25,7 +25,7 @@ I'm a sophomore studying **Civil Engineering at Jadavpur University**, and I'm a
 
 ### [Dot Musica](https://github.com/swarnabha0252/dot-musica)
 
-A dot-matrix cassette player widget for Android that shows and controls music from any app, with spinning reels, instant controls, Black / White / Glass themes and a sleep timer. Runs fully on the device: no internet, accounts or tracking.
+A dot-matrix cassette player widget for Android that shows and controls music from any app, with spinning reels, instant controls, Black / White / Glass themes and a sleep timer.
 
 <p>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
