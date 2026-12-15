@@ -15,6 +15,26 @@ I'm a sophomore studying **Civil Engineering at Jadavpur University**, and I'm a
 
 <br>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=45&section=header&text=Featured%20Project&fontSize=22&fontColor=fff" width="100%"/>
+
+<br>
+
+<a href="https://github.com/swarnabha0252/dot-musica">
+<img src="https://raw.githubusercontent.com/swarnabha0252/dot-musica/main/docs/widget-4x2.png" width="480" alt="Dot Musica widget"/>
+</a>
+
+### [Dot Musica](https://github.com/swarnabha0252/dot-musica)
+
+A dot-matrix cassette player widget for Android that shows and controls music from any app, with spinning reels, instant controls, Black / White / Glass themes and a sleep timer. Runs fully on the device: no internet, accounts or tracking.
+
+<p>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<a href="https://github.com/swarnabha0252/dot-musica/releases"><img src="https://img.shields.io/badge/Download-APK-000000?style=for-the-badge&logo=android&logoColor=white"/></a>
+</p>
+
+<br>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,30&height=45&section=header&text=Tech%20Stack&fontSize=22&fontColor=fff" width="100%"/>
 
 <br>
@@ -28,6 +48,7 @@ I'm a sophomore studying **Civil Engineering at Jadavpur University**, and I'm a
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
@@ -52,6 +73,13 @@ I'm a sophomore studying **Civil Engineering at Jadavpur University**, and I'm a
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+</p>
+
+### Mobile Development
+
+<p>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white"/>
 </p>
 
 </div>
